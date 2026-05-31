@@ -1,0 +1,50 @@
+# Frontend - Next.js
+reminder_app/node_modules/
+reminder_app/.next/
+reminder_app/out/
+reminder_app/.env.local
+reminder_app/.env.*.local
+reminder_app/.env
+reminder_app/*.pem
+reminder_app/.npm
+reminder_app/.eslintcache
+
+# Backend - Python
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/.Python
+backend/env/
+backend/venv/
+backend/ENV/
+backend/build/
+backend/develop-eggs/
+backend/dist/
+backend/downloads/
+backend/eggs/
+backend/.eggs/
+backend/lib/
+backend/lib64/
+backend/parts/
+backend/sdist/
+backend/var/
+backend/wheels/
+backend/*.egg-info/
+backend/.installed.cfg
+backend/*.egg
+backend/.env
+backend/instance/
+backend/logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+*.log
+.DS_Store
